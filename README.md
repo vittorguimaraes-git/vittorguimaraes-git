@@ -1,44 +1,79 @@
-# Olá, eu sou o Vittor 👋
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Vittor - Python Backend Developer">
+</p>
 
-Estudante de **Análise e Desenvolvimento de Sistemas (FIAP)** com foco em backend com Python.
-Estou em busca de **estágio em desenvolvimento de software, backend ou Python**.
+<h3 align="center">Desenvolvedor em formação | Python Backend</h3>
 
-Depois de quase 10 anos como atleta profissional de Taekwondo, levo para o código a disciplina e a constância que o esporte me ensinou.
+<p align="center">
+  Estudante de Análise e Desenvolvimento de Sistemas na FIAP.
+  <br>
+  Interessado em desenvolvimento de software, arquitetura e construção de aplicações.
+</p>
 
-## Em que estou trabalhando
-
-Sigo um plano de estudos de backend com Python, avançando por blocos de conteúdo: ambiente e dependências, testes com pytest, SQL, arquitetura em camadas e APIs REST.
-
-**Projeto em andamento:** [library-manager-api](https://github.com/vittorguimaraes-git/library-manager-api), a reestruturação do meu sistema de biblioteca, com ambiente reproduzível, testes e, depois, uma API REST.
-
-## Projetos
-
-| Projeto | O que faz | Tecnologias |
-|---|---|---|
-| [LibraryManager](https://github.com/vittorguimaraes-git/academic-projects/tree/main/src/LibraryManager) | Sistema de biblioteca em linha de comando: livros, usuários, empréstimos e devoluções, organizado em camadas | Python, SQLite |
-| [Expense Organizer](https://github.com/vittorguimaraes-git/academic-projects/tree/main/src/ExpenseOrganizer) | Controle de receitas e despesas, com relatório mensal e exportação para CSV | Python, JSON |
-| [To-do List](https://github.com/vittorguimaraes-git/academic-projects/tree/main/src/todo_list) | Gerenciador de tarefas no terminal, com prioridade e data de vencimento | Python, JSON |
-| [Estudos de Python](https://github.com/vittorguimaraes-git/cursoemvideo-python) | Exercícios e anotações do meu progresso no curso de Python | Python |
-
-Os três primeiros estão no repositório `academic-projects`, hoje arquivado como histórico de aprendizado.
-
-## Tecnologias
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**Aprendendo agora:** pytest, SQL avançado (JOIN e transações), APIs REST com FastAPI e Docker.
-
-## Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vittor-guimar%C3%A3es-0b3a0b42a/)
-
-E-mail: **[vittorguimaraes.git@gmail.com](mailto:vittorguimaraes.git@gmail.com)**
-
-*English: Software development student (FIAP) focused on Python backend, looking for an internship.*
+<p align="center">
+  <a href="https://github.com/vittorguimaraes-git">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
 ---
 
-[![Animated snake following my GitHub contribution graph](https://raw.githubusercontent.com/vittorguimaraes-git/vittorguimaraes-git/snake-output/contribution-snake.gif)](https://raw.githubusercontent.com/vittorguimaraes-git/vittorguimaraes-git/snake-output/contribution-snake.gif)
+<h2>👨‍💻 Sobre mim</h2>
+
+- 🎓 Estudante de Análise e Desenvolvimento de Sistemas — FIAP.
+- 🐍 Estudando Python e desenvolvimento Backend.
+- 🧪 Desenvolvendo conhecimentos em testes automatizados.
+- 🗄️ Explorando SQL, bancos de dados e persistência.
+- 🏗️ Interessado em arquitetura de software e organização de projetos.
+- 🎯 Em busca de uma oportunidade de estágio em desenvolvimento de software.
+
+---
+
+<h2>🛠️ Tecnologias e ferramentas</h2>
+
+<table>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"><br>
+      <strong>Python</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" alt="SQLite"><br>
+      <strong>SQLite</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt="Git"><br>
+      <strong>Git</strong>
+    </td>
+    <td align="center" width="120">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" alt="GitHub"><br>
+      <strong>GitHub</strong>
+    </td>
+  </tr>
+</table>
+
+<p>
+  <strong>Também estudando:</strong> pytest, Poetry, SQL e APIs REST.
+</p>
+
+---
+
+<h2>🚀 Projeto em destaque</h2>
+
+<h3>📚 Library Manager API</h3>
+
+<p>
+  Aplicação de gerenciamento de biblioteca desenvolvida em Python.
+</p>
+
+- Organização modular.
+- Separação entre models, services, database e utils.
+- Persistência de dados com SQLite.
+- Testes automatizados com pytest.
+- Gerenciamento de dependências com Poetry.
+
+<p>
+  <a href="https://github.com/vittorguimaraes-git/library-manager-api">
+    <img src="https://img.shields.io/badge/VER%20PROJETO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto">
+  </a>
+</p>
