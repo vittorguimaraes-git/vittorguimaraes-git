@@ -1,4 +1,4 @@
-[![Vittor Guimarães — Python Backend Developer in Progress](./assets/banner.jpeg)](https://github.com/vittorguimaraes-git)
+[![Vittor Guimarães — Python Backend Developer in Progress](./assets/banner.png)](https://github.com/vittorguimaraes-git)
 
 Estudo **Análise e Desenvolvimento de Sistemas na FIAP** e direciono meus estudos para **desenvolvimento Backend com Python**.
 
