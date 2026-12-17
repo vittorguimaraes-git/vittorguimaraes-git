@@ -10,7 +10,7 @@ Tenho interesse em compreender os fundamentos por trás do desenvolvimento de so
 
 <p align="center">
   <a href="https://github.com/vittorguimaraes-git/library-manager-api">
-    <img src="./assets/library-manager.png" width="70%" alt="Library Manager API — aplicação de gerenciamento de biblioteca em Python">
+    <img src="./assets/library.jpeg" width="70%" alt="Library Manager API — aplicação de gerenciamento de biblioteca em Python">
   </a>
 </p>
 
