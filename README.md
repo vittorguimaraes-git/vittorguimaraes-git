@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Vittor - Python Backend Developer">
+  <img src="assets/banner.png" width="100%" alt="Vittor — Python Backend Developer in Progress">
 </p>
 
 <h3 align="center">Desenvolvedor em formação | Python Backend</h3>
@@ -18,13 +18,13 @@
 
 ---
 
-<h2>👨‍💻 Sobre mim</h2>
+<h2>⌨️ Sobre mim</h2>
 
 - 🎓 Estudante de Análise e Desenvolvimento de Sistemas — FIAP.
 - 🐍 Estudando Python e desenvolvimento Backend.
 - 🧪 Desenvolvendo conhecimentos em testes automatizados.
 - 🗄️ Explorando SQL, bancos de dados e persistência.
-- 🏗️ Interessado em arquitetura de software e organização de projetos.
+- ⚙️ Interessado em arquitetura de software e boas práticas.
 - 🎯 Em busca de uma oportunidade de estágio em desenvolvimento de software.
 
 ---
@@ -33,47 +33,74 @@
 
 <table>
   <tr>
-    <td align="center" width="120">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" alt="Python"><br>
+    <td align="center" width="16%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="42" alt="Python"><br>
       <strong>Python</strong>
     </td>
-    <td align="center" width="120">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="40" alt="SQLite"><br>
+    <td align="center" width="16%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="42" alt="SQLite"><br>
       <strong>SQLite</strong>
     </td>
-    <td align="center" width="120">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" alt="Git"><br>
+    <td align="center" width="16%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="42" alt="Git"><br>
       <strong>Git</strong>
     </td>
-    <td align="center" width="120">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" alt="GitHub"><br>
+    <td align="center" width="16%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="42" alt="GitHub"><br>
       <strong>GitHub</strong>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" width="42" alt="pytest"><br>
+      <strong>pytest</strong>
+    </td>
+    <td align="center" width="16%">
+      <img src="https://python-poetry.org/images/logo-origami.svg" width="42" alt="Poetry"><br>
+      <strong>Poetry</strong>
     </td>
   </tr>
 </table>
 
 <p>
-  <strong>Também estudando:</strong> pytest, Poetry, SQL e APIs REST.
+  <strong>Também estudando:</strong> SQL, APIs REST e boas práticas de desenvolvimento.
 </p>
 
 ---
 
 <h2>🚀 Projeto em destaque</h2>
 
-<h3>📚 Library Manager API</h3>
+<table>
+  <tr>
+    <td width="72%" valign="top">
+      <h3>📚 Library Manager API</h3>
+      <p>Aplicação de gerenciamento de biblioteca desenvolvida em Python.</p>
+      <ul>
+        <li>Organização modular.</li>
+        <li>Separação entre <code>models</code>, <code>services</code>, <code>database</code> e <code>utils</code>.</li>
+        <li>Persistência de dados com SQLite.</li>
+        <li>Testes automatizados com pytest.</li>
+        <li>Gerenciamento de dependências com Poetry.</li>
+      </ul>
+      <a href="https://github.com/vittorguimaraes-git/library-manager-api">
+        <img src="https://img.shields.io/badge/VER%20PROJETO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto">
+      </a>
+    </td>
+    <td width="28%" align="center" valign="middle">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="100" alt="Python">
+    </td>
+  </tr>
+</table>
+
+---
+
+<h2>📈 Minha jornada</h2>
 
 <p>
-  Aplicação de gerenciamento de biblioteca desenvolvida em Python.
+  Atualmente estou concentrando meus estudos em fundamentos de programação,
+  boas práticas de desenvolvimento e construção de aplicações organizadas e testáveis.
+  Acredito que aprender a construir software começa por compreender os fundamentos
+  por trás de cada decisão técnica.
 </p>
 
-- Organização modular.
-- Separação entre models, services, database e utils.
-- Persistência de dados com SQLite.
-- Testes automatizados com pytest.
-- Gerenciamento de dependências com Poetry.
-
-<p>
-  <a href="https://github.com/vittorguimaraes-git/library-manager-api">
-    <img src="https://img.shields.io/badge/VER%20PROJETO-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto">
-  </a>
+<p align="center">
+  <i>“Building knowledge, one project at a time.”</i>
 </p>
