@@ -1,6 +1,7 @@
 [![Vittor Guimarães — Python Backend Developer in Progress](./assets/banner.png)](https://github.com/vittorguimaraes-git)
-
-Estudo **Análise e Desenvolvimento de Sistemas na FIAP** e direciono meus estudos para **desenvolvimento Backend com Python**.
+<p align="center">
+  Estudo **Análise e Desenvolvimento de Sistemas na FIAP**.
+</p>
 
 Tenho interesse em compreender os fundamentos por trás do desenvolvimento de software, construir aplicações organizadas e desenvolver soluções que possam resolver problemas reais.
 
